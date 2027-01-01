@@ -161,3 +161,5 @@ bid-matrix.com, f2c71a45ea149366, RESELLER
 unity.com, 9136246, DIRECT, 96cabb5fbdde37a7
 vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
 voisetech.com, 1066, RESELLER
+undertone.com, 4325, RESELLER
+playdigo.com, 1965, RESELLER
